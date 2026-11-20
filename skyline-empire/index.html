@@ -22,7 +22,7 @@
 <body>
 <main>
   <h1>Skyline Empire</h1>
-  <p class="meta">Rota Studio · Son güncelleme / Last updated: 14.11.2026</p>
+  <p class="meta">Rota Studio · Son güncelleme / Last updated: 20.11.2026</p>
   <nav><a href="#tr">Türkçe</a><a href="#en">English</a><a href="#destek">Destek / Support</a></nav>
 
   <section id="tr" lang="tr">
@@ -45,17 +45,22 @@
        Bağlarsanız Game Center oyuncu kimliğiniz hesabınızla birlikte saklanır.</p>
 
     <h2>Kullanım ölçümü ve reklam ölçümü</h2>
-    <p><b>Anonim kullanım ölçümü (TelemetryDeck):</b> varsayılan olarak açıktır. Oyunu iyileştirmek için kaba olaylar gönderilir: oturum süresi (aralık olarak),
-       açılan ekranlar, rehber adımları, ilerleme kilometre taşları, satın alma akışının adımları ve ürünün kısa adı, hata türü, cihaz modeli,
-       işletim sistemi sürümü, uygulama sürümü ve cihazın bölge ayarı. Veriler, cihazda üretilen rastgele bir kimliğin özetiyle gönderilir; ad,
-       oyuncu kimliği, reklam kimliği ve konum gönderilmez. IP adresiniz TelemetryDeck sunucularında saklanmaz. Kapatmak için oyunda
-       Ayarlar (dişli) &gt; Gizlilik &gt; &quot;Anonim kullanım verisi&quot; satırını kullanın; kapatınca cihazdaki rastgele kimlik silinir.</p>
+    <p><b>Kullanım ölçümü (Unity Analytics):</b> oyunu iyileştirmek için oyun içi kullanım olayları Unity Analytics ile toplanır: oturum başlangıcı
+       ve süresi (aralık olarak), açılan ekranlar, rehber adımları, ilerleme kilometre taşları (seviye, kariyer basamağı, ilk arsa ve ilk bina gibi),
+       ihale ve anlaşma olayları, satın alma akışının adımları ve ürünün kısa adı, hata türü. Unity Analytics bunlara ek olarak cihaz ve uygulama
+       bilgisini (cihaz modeli, işletim sistemi ve uygulama sürümü, dil), IP adresinden çıkarılan ülkeyi ve oturum bilgisini kendiliğinden kaydeder.
+       Veriler oyuncu kimliğinizle ve Unity'nin bu kurulum için ürettiği kimlikle ilişkilendirilir. Adınız, e-postanız, şirket adınız, reklam
+       kimliğiniz (IDFA) ve hassas konumunuz gönderilmez; veriler reklam için kullanılmaz.
+       <b>Varsayılan:</b> açıktır; Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de (ve cihazın bölge ayarı okunamazsa) siz açana kadar kapalıdır.
+       Daha önce oyunda kullanım verisi paylaşımını reddettiyseniz kapalı kalır. Kapatmak (ya da açmak) için Ayarlar (dişli) &gt; Gizlilik &gt;
+       &quot;Kullanım verisi&quot; satırını kullanın; değişiklik hemen uygulanır.</p>
+    <p>Oyun artık TelemetryDeck kullanmıyor: 20.11.2026'dan sonra yayımlanan sürümler bu hizmete veri göndermez. Daha eski sürümler, güncelleyene
+       kadar anonim kullanım olaylarını TelemetryDeck GmbH'ye (Almanya; <a href="https://telemetrydeck.com/privacy/">TelemetryDeck Gizlilik</a>)
+       göndermeye devam edebilir; bu sürümlerde Ayarlar (dişli) &gt; Gizlilik &gt; &quot;Anonim kullanım verisi&quot; satırıyla kapatılır.</p>
     <p><b>Reklam ölçümü (Meta):</b> kendi reklamlarımızın işe yarayıp yaramadığını ölçmek için uygulama kurulumu, uygulama açılışı ve satın alma
        olayları (ürün, fiyat, para birimi) ile cihaz ve uygulama bilgisi Meta Platforms'a gönderilir. Reklam kimliğine (IDFA) erişilmez ve oyun
        izleme izni penceresi göstermez. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre dışında varsayılan olarak açıktır; bu bölgelerde siz açana kadar kapalıdır.
        Kapatmak (ya da bu bölgelerde açmak) için Ayarlar (dişli) &gt; Gizlilik &gt; &quot;Reklam ölçümü&quot; satırını kullanın.</p>
-    <p><b>Ayrıntılı oyun analizi (Unity Analytics):</b> varsayılan olarak kapalıdır; yalnızca Ayarlar (dişli) &gt; Gizlilik &gt; &quot;Ayrıntılı oyun analizi&quot;
-       satırından siz açarsanız anonim kullanım olayları toplanır.</p>
 
     <h2>Uygulama içi satın almalar</h2>
     <p>Satın almalar Apple (App Store) tarafından işlenir. Kart ya da ödeme bilgilerinizi görmeyiz. Satın aldığınız içeriği hesabınıza
@@ -72,9 +77,8 @@
     <h2>Hizmet sağlayıcılar ve veri konumu</h2>
     <p>Hizmet sağlayıcılarımız:</p>
     <ul>
-      <li><b>Unity Technologies (Unity Gaming Services):</b> hesaplar, bulut kaydı ve sunucu. Veriler Unity'nin Avrupa Birliği ve Amerika Birleşik Devletleri'ndeki
+      <li><b>Unity Technologies (Unity Gaming Services):</b> hesaplar, bulut kaydı, sunucu ve kullanım ölçümü (Unity Analytics). Veriler Unity'nin Avrupa Birliği ve Amerika Birleşik Devletleri'ndeki
           altyapısında işlenebilir. Ayrıntı: <a href="https://unity.com/legal/privacy-policy">Unity Gizlilik Politikası</a>.</li>
-      <li><b>TelemetryDeck GmbH (Almanya):</b> anonim kullanım ölçümü. Ayrıntı: <a href="https://telemetrydeck.com/privacy/">TelemetryDeck Gizlilik</a>.</li>
       <li><b>Meta Platforms Ireland / Meta Platforms, Inc.:</b> reklam ölçümü; veriler ABD'ye aktarılabilir. Ayrıntı: <a href="https://www.facebook.com/privacy/policy/">Meta Gizlilik Politikası</a>.</li>
       <li><b>RevenueCat:</b> satın alma kayıtlarının işlenmesi.</li>
       <li><b>Apple:</b> satın almaların işlenmesi (App Store) ve isteğe bağlı Game Center girişi.</li>
@@ -89,8 +93,8 @@
     <h2>Haklarınız</h2>
     <p>KVKK ve GDPR kapsamında verilerinize erişme, düzeltme, silme, işlemeye itiraz etme ve verilerinizi taşıma hakkınız vardır.
        Talepleriniz için yukarıdaki adrese yazabilirsiniz. Ayrıca bulunduğunuz ülkenin veri koruma kurumuna başvurabilirsiniz.
-       TelemetryDeck verisi kimliğinizle eşleştirilemediği için kişiye özel silinemez; ölçümü kapatmak cihazdaki kimliği siler.
-       Meta'ya giden veriye itiraz etmek için &quot;Reklam ölçümü&quot; satırını kapatabilirsiniz.</p>
+       Kullanım ölçümüne itiraz etmek için &quot;Kullanım verisi&quot; satırını kapatabilirsiniz; hesabınızı oyunda sildiğinizde bu kurulumun
+       Unity Analytics verisinin silinmesi de istenir. Meta'ya giden veriye itiraz etmek için &quot;Reklam ölçümü&quot; satırını kapatabilirsiniz.</p>
 
     <h2>Çocuklar</h2>
     <p>Skyline Empire 13 yaşından küçük çocuklara yönelik değildir ve bilerek onlardan veri toplamaz. Böyle bir durumu fark ederseniz
@@ -119,17 +123,22 @@
        player identifier is stored with your account.</p>
 
     <h2>Usage measurement and ad measurement</h2>
-    <p><b>Anonymous usage measurement (TelemetryDeck):</b> on by default. To improve the game, coarse events are sent: session length (as a range),
-       screens opened, tutorial steps, progress milestones, the steps of the purchase flow and the short product name, error type, device model,
-       OS version, app version and the device's region setting. Data is sent under a hash of a random ID generated on your device; no names,
-       player ID, advertising identifier or location are sent. Your IP address is not stored on TelemetryDeck's servers. To switch it off, use
-       Settings (gear) &gt; Privacy &gt; &quot;Anonymous usage data&quot; in the game; switching it off deletes the random ID on your device.</p>
+    <p><b>Usage measurement (Unity Analytics):</b> to improve the game, in-game usage events are collected with Unity Analytics: session start and
+       length (as a range), screens opened, tutorial steps, progress milestones (such as level, career rank, first plot and first building), tender and
+       deal events, the steps of the purchase flow and the short product name, and error type. In addition, Unity Analytics automatically records
+       device and app information (device model, OS and app version, language), the country derived from your IP address, and session information.
+       The data is linked to your player ID and to an ID Unity generates for this installation. Your name, email address, company name, advertising
+       identifier (IDFA) and precise location are not sent, and the data is not used for advertising.
+       <b>Default:</b> on; in the European Economic Area, the United Kingdom and Switzerland (and if the device's region setting cannot be read) it is
+       off until you switch it on. If you previously declined usage data in the game, it stays off. To switch it off (or on), use Settings (gear) &gt;
+       Privacy &gt; &quot;Usage data&quot;; the change applies immediately.</p>
+    <p>The game no longer uses TelemetryDeck: versions released after 20.11.2026 send no data to that service. Older versions may keep sending
+       anonymous usage events to TelemetryDeck GmbH (Germany; <a href="https://telemetrydeck.com/privacy/">TelemetryDeck Privacy</a>) until you update;
+       in those versions it is switched off under Settings (gear) &gt; Privacy &gt; &quot;Anonymous usage data&quot;.</p>
     <p><b>Ad measurement (Meta):</b> to measure whether our own advertising works, app install, app launch and purchase events (product, price,
        currency) together with device and app information are shared with Meta Platforms. The advertising identifier (IDFA) is not accessed and the game
        shows no tracking prompt. It is on by default outside the European Economic Area, the United Kingdom and Switzerland; in those regions it is off until you switch it on.
        To switch it off (or on, in those regions), use Settings (gear) &gt; Privacy &gt; &quot;Ad measurement&quot;.</p>
-    <p><b>Detailed game analytics (Unity Analytics):</b> off by default; anonymous usage events are collected only if you switch it on under
-       Settings (gear) &gt; Privacy &gt; &quot;Detailed game analytics&quot;.</p>
 
     <h2>In-app purchases</h2>
     <p>Purchases are processed by Apple (App Store). We never see your card or payment details. To credit your purchase to your account,
@@ -146,9 +155,8 @@
     <h2>Service providers and data location</h2>
     <p>Our service providers:</p>
     <ul>
-      <li><b>Unity Technologies (Unity Gaming Services):</b> accounts, cloud save and server. Data may be processed on Unity's infrastructure in the
+      <li><b>Unity Technologies (Unity Gaming Services):</b> accounts, cloud save, server and usage measurement (Unity Analytics). Data may be processed on Unity's infrastructure in the
           European Union and the United States. Details: <a href="https://unity.com/legal/privacy-policy">Unity Privacy Policy</a>.</li>
-      <li><b>TelemetryDeck GmbH (Germany):</b> anonymous usage measurement. Details: <a href="https://telemetrydeck.com/privacy/">TelemetryDeck Privacy</a>.</li>
       <li><b>Meta Platforms Ireland / Meta Platforms, Inc.:</b> ad measurement; data may be transferred to the United States. Details: <a href="https://www.facebook.com/privacy/policy/">Meta Privacy Policy</a>.</li>
       <li><b>RevenueCat:</b> processing of purchase records.</li>
       <li><b>Apple:</b> processing of purchases (App Store) and optional Game Center sign-in.</li>
@@ -163,8 +171,8 @@
     <h2>Your rights</h2>
     <p>Under the GDPR and Turkish data protection law (KVKK) you have the right to access, correct, delete and port your data and to object
        to processing. Write to the address above for any request. You may also contact the data protection authority in your country.
-       TelemetryDeck data cannot be matched to your identity and therefore cannot be deleted individually; switching measurement off deletes the ID on your device.
-       To object to data going to Meta, switch off the &quot;Ad measurement&quot; row.</p>
+       To object to usage measurement, switch off the &quot;Usage data&quot; row; deleting your account in the game also requests deletion of this
+       installation's Unity Analytics data. To object to data going to Meta, switch off the &quot;Ad measurement&quot; row.</p>
 
     <h2>Children</h2>
     <p>Skyline Empire is not directed at children under 13 and does not knowingly collect their data. If you become aware of such a case,
