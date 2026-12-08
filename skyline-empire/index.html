@@ -22,7 +22,7 @@
 <body>
 <main>
   <h1>Skyline Empire</h1>
-  <p class="meta">Rota Studio · Son güncelleme / Last updated: 20.11.2026</p>
+  <p class="meta">Rota Studio · Son güncelleme / Last updated: 08.12.2026</p>
   <nav><a href="#tr">Türkçe</a><a href="#en">English</a><a href="#destek">Destek / Support</a></nav>
 
   <section id="tr" lang="tr">
@@ -58,17 +58,17 @@
        kadar anonim kullanım olaylarını TelemetryDeck GmbH'ye (Almanya; <a href="https://telemetrydeck.com/privacy/">TelemetryDeck Gizlilik</a>)
        göndermeye devam edebilir; bu sürümlerde Ayarlar (dişli) &gt; Gizlilik &gt; &quot;Anonim kullanım verisi&quot; satırıyla kapatılır.</p>
     <p><b>Reklam ölçümü (Meta):</b> kendi reklamlarımızın işe yarayıp yaramadığını ölçmek için uygulama kurulumu, uygulama açılışı ve satın alma
-       olayları (ürün, fiyat, para birimi) ile cihaz ve uygulama bilgisi Meta Platforms'a gönderilir. Reklam kimliğine (IDFA) erişilmez ve oyun
-       izleme izni penceresi göstermez. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre dışında varsayılan olarak açıktır; bu bölgelerde siz açana kadar kapalıdır.
+       olayları (ürün, fiyat, para birimi) ile cihaz ve uygulama bilgisi Meta Platforms'a gönderilir. Reklam kimliğine (iOS'ta IDFA, Android'de Google reklam kimliği) erişilmez ve oyun
+       izleme izni penceresi göstermez. Android'de bir reklamdan gelen kurulum, Google Play'in kurulum kaynağı bilgisiyle (Install Referrer) eşleştirilir. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre dışında varsayılan olarak açıktır; bu bölgelerde siz açana kadar kapalıdır.
        Kapatmak (ya da bu bölgelerde açmak) için Ayarlar (dişli) &gt; Gizlilik &gt; &quot;Reklam ölçümü&quot; satırını kullanın.</p>
 
     <h2>Uygulama içi satın almalar</h2>
-    <p>Satın almalar Apple (App Store) tarafından işlenir. Kart ya da ödeme bilgilerinizi görmeyiz. Satın aldığınız içeriği hesabınıza
+    <p>Satın almalar Apple (App Store) ya da Google (Google Play) tarafından işlenir. Kart ya da ödeme bilgilerinizi görmeyiz. Satın aldığınız içeriği hesabınıza
        tanımlayabilmek için yalnızca işlem kimliği ve ürün bilgisi sunucumuzda doğrulanır ve saklanır. Satın alma kayıtları, satın aldığınız içeriğin size
-       teslim edilebilmesi için RevenueCat üzerinden de işlenir. Reklam ölçümü açıksa satın alma olayı Meta'ya da gönderilir (yukarıya bakın).</p>
+       teslim edilebilmesi için RevenueCat üzerinden de işlenebilir. Reklam ölçümü açıksa satın alma olayı Meta'ya da gönderilir (yukarıya bakın).</p>
 
     <h2>Reklam ve izleme</h2>
-    <p>Oyunda reklam gösterilmez. Uygulama uygulamalar arası izleme (ATT) izni istemez ve reklam kimliğinize (IDFA) erişmez.
+    <p>Oyunda reklam gösterilmez. Uygulama uygulamalar arası izleme (ATT) izni istemez ve reklam kimliğinize (iOS'ta IDFA, Android'de Google reklam kimliği) erişmez.
        Reklam ölçümü için yukarıdaki &quot;Kullanım ölçümü ve reklam ölçümü&quot; bölümüne bakın.</p>
 
     <h2>Bildirimler</h2>
@@ -82,6 +82,7 @@
       <li><b>Meta Platforms Ireland / Meta Platforms, Inc.:</b> reklam ölçümü; veriler ABD'ye aktarılabilir. Ayrıntı: <a href="https://www.facebook.com/privacy/policy/">Meta Gizlilik Politikası</a>.</li>
       <li><b>RevenueCat:</b> satın alma kayıtlarının işlenmesi.</li>
       <li><b>Apple:</b> satın almaların işlenmesi (App Store) ve isteğe bağlı Game Center girişi.</li>
+      <li><b>Google:</b> satın almaların işlenmesi (Google Play).</li>
     </ul>
 
     <h2>Saklama süresi ve silme</h2>
@@ -136,17 +137,17 @@
        anonymous usage events to TelemetryDeck GmbH (Germany; <a href="https://telemetrydeck.com/privacy/">TelemetryDeck Privacy</a>) until you update;
        in those versions it is switched off under Settings (gear) &gt; Privacy &gt; &quot;Anonymous usage data&quot;.</p>
     <p><b>Ad measurement (Meta):</b> to measure whether our own advertising works, app install, app launch and purchase events (product, price,
-       currency) together with device and app information are shared with Meta Platforms. The advertising identifier (IDFA) is not accessed and the game
-       shows no tracking prompt. It is on by default outside the European Economic Area, the United Kingdom and Switzerland; in those regions it is off until you switch it on.
+       currency) together with device and app information are shared with Meta Platforms. The advertising identifier (IDFA on iOS, Google advertising ID on Android) is not accessed and the game
+       shows no tracking prompt. On Android, an install that came from an ad is matched using Google Play's install referrer. It is on by default outside the European Economic Area, the United Kingdom and Switzerland; in those regions it is off until you switch it on.
        To switch it off (or on, in those regions), use Settings (gear) &gt; Privacy &gt; &quot;Ad measurement&quot;.</p>
 
     <h2>In-app purchases</h2>
-    <p>Purchases are processed by Apple (App Store). We never see your card or payment details. To credit your purchase to your account,
-       only the transaction ID and product information are verified and stored on our server. Purchase records are also processed through RevenueCat so
+    <p>Purchases are processed by Apple (App Store) or Google (Google Play). We never see your card or payment details. To credit your purchase to your account,
+       only the transaction ID and product information are verified and stored on our server. Purchase records may also be processed through RevenueCat so
        that your purchase can be delivered. If ad measurement is on, the purchase event is also sent to Meta (see above).</p>
 
     <h2>Advertising and tracking</h2>
-    <p>The game shows no ads. The app does not ask for App Tracking Transparency permission and does not access your advertising identifier (IDFA).
+    <p>The game shows no ads. The app does not ask for App Tracking Transparency permission and does not access your advertising identifier (IDFA on iOS, Google advertising ID on Android).
        For ad measurement, see &quot;Usage measurement and ad measurement&quot; above.</p>
 
     <h2>Notifications</h2>
@@ -160,6 +161,7 @@
       <li><b>Meta Platforms Ireland / Meta Platforms, Inc.:</b> ad measurement; data may be transferred to the United States. Details: <a href="https://www.facebook.com/privacy/policy/">Meta Privacy Policy</a>.</li>
       <li><b>RevenueCat:</b> processing of purchase records.</li>
       <li><b>Apple:</b> processing of purchases (App Store) and optional Game Center sign-in.</li>
+      <li><b>Google:</b> processing of purchases (Google Play).</li>
     </ul>
 
     <h2>Retention and deletion</h2>
